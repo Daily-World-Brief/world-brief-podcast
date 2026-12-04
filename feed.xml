@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>World Brief</title>
+    <link>https://daily-world-brief.github.io/world-brief-podcast/play.html</link>
+    <description>Daily world news podcast: the world, the USA and India, with Jake and Emma.</description>
+    <language>en-us</language>
+    <itunes:author>World Brief bot</itunes:author>
+    <itunes:image href="https://daily-world-brief.github.io/world-brief-podcast/cover.png"/>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>World Brief — Friday, 04 December 2026 (Full)</title>
+      <description>The Reserve Bank of India delivered a surprise 50-basis-point rate hike to fight inflation, while US tech stocks fell after reports showed OpenAI missed revenue targets.
+
+• RBI 50 bps jumbo rate hike
+• US Senate subpoenas Nvidia board
+• OpenAI revenue target misses and tech selloff
+• Bitcoin slides on post-quantum encryption alarms
+• Canada Carney drops 2030 climate goals
+• India-US bilateral trade agreement advances</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-04-morning.mp3" length="12874412" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-04-morning.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 08:10:35 -0500</pubDate>
+      <itunes:duration>1609</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Thursday, 03 December 2026 (Full)</title>
+      <description>Anthropic announces plans for an applied frontier AI lab in India, while global tech giants sound an urgent cybersecurity alarm over post-quantum encryption vulnerabilities.
+
+• Anthropic AI Lab in India
+• Tech Giants Issue Post-Quantum Encryption Warning
+• Nvidia CEO Senate Testimony
+• India Parliament Passes Delimitation Bill
+• US Supreme Court AR-15 Arguments</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-03-morning.mp3" length="4483820" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-03-morning.mp3</guid>
+      <pubDate>Thu, 03 Dec 2026 08:10:39 -0500</pubDate>
+      <itunes:duration>560</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Wednesday, 02 December 2026 (Full)</title>
+      <description>Wall Street rebounds as S&amp;P 500 reclaims 7,400, while in India, the Lok Sabha passes a Bill to expand Parliament and reserve a third of seats for women.
+
+• India Lok Sabha Passes Landmark Delimitation Bill
+• Nvidia CEO Jensen Huang Faces Capitol Hill Grilling
+• Warren Buffett Passes Away at Age 96
+• India-US Finalize Trade Deal Text
+• US Supreme Court Hears AR-15 Weapon Ban Challenge</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-02-morning.mp3" length="6141932" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-02-morning.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 08:10:55 -0500</pubDate>
+      <itunes:duration>767</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Tuesday, 01 December 2026 (Full)</title>
+      <description>Anthropic pauses AI model releases after discovering encryption flaws while Nvidia faces US congressional scrutiny over chip exports.
+
+• Anthropic AI Cryptography Flaw
+• Nvidia CEO Congressional Hearing
+• Kim Jong Un China Visit
+• India US Trade Talks
+• Canada AI Cyberattack
+• Australia Student Visa Fee Hike</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-01-morning.mp3" length="6689132" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-01-morning.mp3</guid>
+      <pubDate>Tue, 01 Dec 2026 08:10:48 -0500</pubDate>
+      <itunes:duration>836</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Monday, 30 November 2026 (Full)</title>
+      <description>India's Q2 GDP surges by a stronger-than-expected **7.9%**, while Wall Street and Indian equities extend their tech-led rebound ahead of a heavy week of central bank and congressional hearings.
+
+• India Q2 GDP surges 7.9% beating estimates
+• Nvidia CEO Jensen Huang faces Capitol Hill hearings
+• Indian rupee logs best month in eight years on $16B inflows
+• RBI interest rate decision and rate hike split
+• Japan forms 57-company fusion reactor alliance.</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-11-30-morning.mp3" length="8272172" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-11-30-morning.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 08:12:19 -0500</pubDate>
+      <itunes:duration>1033</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Weekly Deep Dive — Sunday, 29 November 2026 (Weekly)</title>
+      <description>Tech stocks rebounded as Anthropic recovered from a post-IPO slump, while India and the US reached the final stage of trade talks and Taiwan voted to revive nuclear energy for AI demand.
+
+• Wall Street Rebounds After Anthropic IPO Volatility
+• India-US Trade Deal Nears Finalization
+• Taiwan Scraps Nuclear-Free Policy for AI Energy
+• SEBI Moves to Regulate Pre-IPO Trading
+• Pakistan Deploys Troops to Saudi Arabia</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-11-29-weekly.mp3" length="11507948" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-11-29-weekly.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 09:10:43 -0500</pubDate>
+      <itunes:duration>1438</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Sunday, 29 November 2026 (Full)</title>
+      <description>Wall Street bounds higher led by a 2.3% Nasdaq surge and Anthropic trading above its IPO price, while Pakistan plans to deploy military troops to Saudi Arabia to bolster defenses against Houthi strikes.
+
+• US Markets Rebound as Nasdaq Jumps
+• Pakistan Deploys Troops to Saudi Arabia
+• SEBI Proposes Pre-IPO Exchange Platform
+• Taiwan Scraps Nuclear-Free Policy
+• Starlink Used in Middle East Conflict</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-11-29-morning.mp3" length="8396588" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-11-29-morning.mp3</guid>
+      <pubDate>Sun, 29 Nov 2026 08:10:42 -0500</pubDate>
+      <itunes:duration>1049</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Saturday, 28 November 2026 (Full)</title>
+      <description>OpenAI has countersued Apple over alleged trade secret theft and supplier pressure, as US tech stocks bounce back from a sharp monthly sell-off.
+
+• OpenAI Countersues Apple
+• Wall Street Black Friday Tech Rebound
+• India-US Trade Pact Finalization
+• SEBI Approves Svatantra Microfin IPO and Pre-IPO Exchange
+• SpaceX 1 Million Satellite Orbital Data Center Approval</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-11-28-morning.mp3" length="6334316" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-11-28-morning.mp3</guid>
+      <pubDate>Sat, 28 Nov 2026 08:10:37 -0500</pubDate>
+      <itunes:duration>791</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Friday, 27 November 2026 (Full)</title>
+      <description>IBM halts U.S. visa sponsorship for consulting roles, SAP plans 10,000 AI layoffs, and the India-US trade deal reaches its final stages.
+
+• IBM Ends US Visa Sponsorship
+• SAP Outlines 10,000 AI Layoffs
+• India-US Trade Pact Near Finalization
+• Sensex Tanks 989 Points as Oil Climbs
+• Swiss Critical Infrastructure Hit by AI Cyberattacks
+• Apple Opening First Hyderabad Store</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-11-27-morning.mp3" length="11791916" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-11-27-morning.mp3</guid>
+      <pubDate>Fri, 27 Nov 2026 08:10:53 -0500</pubDate>
+      <itunes:duration>1473</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Thursday, 26 November 2026 (Full)</title>
+      <description>US trade authorities propose 25% tariffs on 14 trading partners including India, while Nvidia halts regional server shipments amid tighter export curbs.
+
+• US Proposes 25% Tariffs on India and Trade Partners
+• Nvidia Halts Southeast Asian Server Shipments
+• Supreme Court Directs Bank Heads on Sanctions
+• Hyderabad Prepares for First Apple Store Opening
+• Macy's Thanksgiving Parade Postponed</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-11-26-morning.mp3" length="6809324" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-11-26-morning.mp3</guid>
+      <pubDate>Thu, 26 Nov 2026 08:10:38 -0500</pubDate>
+      <itunes:duration>851</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Wednesday, 25 November 2026 (Full)</title>
+      <description>Tech valuations re-align as Anthropic falls below its IPO price, while Washington prepares broad new tariff hikes and strips health coverage from 300,000 legal US immigrants.
+
+• Anthropic IPO stock slump below $83
+• US Section 301 tariffs on India and 15 nations
+• 300k legal US immigrants losing Medicare
+• Indian stock market Sensex 1,500pt surge
+• China Shenzhou-24 launches Pakistan astronaut
+• Huawei convicted in US trade secret trial</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-11-25-morning.mp3" length="11441324" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-11-25-morning.mp3</guid>
+      <pubDate>Wed, 25 Nov 2026 08:10:40 -0500</pubDate>
+      <itunes:duration>1430</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
