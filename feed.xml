@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>World Brief</title>
+    <link>https://daily-world-brief.github.io/world-brief-podcast/play.html</link>
+    <description>Daily world news podcast: the world, the USA and India, with Jake and Emma.</description>
+    <language>en-us</language>
+    <itunes:author>World Brief bot</itunes:author>
+    <itunes:image href="https://daily-world-brief.github.io/world-brief-podcast/cover.png"/>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>World Brief — Saturday, 12 December 2026 (Full)</title>
+      <description>The US moved to avert a government shutdown, crude oil plunged on Middle East peace hopes, and Prime Minister Modi kicked off historic trade and mobility talks in Canada.
+
+• US Shutdown Averted
+• Crude Oil Plunge
+• Modi Canada Reset
+• OpenAI Astra &amp; Anthropic Nasdaq 100
+• Serbia Factory Blast</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-12-morning.mp3" length="13123820" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-12-morning.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 08:10:33 -0500</pubDate>
+      <itunes:duration>1640</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Friday, 11 December 2026 (Full)</title>
+      <description>Benjamin Netanyahu has been ousted as Israel's Prime Minister by Gadi Eisenkot, sparking a sharp drop in global oil prices and hope for Middle East de-escalation, even as US markets suffered a sharp selloff over sticky inflation.
+
+• Israel's historic PM handover to Eisenkot
+• Wall Street tech crash and inflation
+• Nvidia leasing pivot and chip smuggling hearings
+• US H-1B wage hikes and Kroger green card suspension
+• Modi visits Canada for landmark trade deal
+• Telangana Nipah containment update</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-11-morning.mp3" length="12092396" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-11-morning.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 08:10:44 -0500</pubDate>
+      <itunes:duration>1511</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Thursday, 10 December 2026 (Full)</title>
+      <description>Global markets slide as the Federal Reserve raises interest rates and signals more tightening to come, while South Korea's parliament impeaches its Supreme Court chief justice.
+
+• Federal Reserve Rate Hike Sparks Global Market Pressures
+• South Korea Impeaches Supreme Court Chief Justice
+• Nvidia Files Delayed 10-Q Report and Adjusts CEO Salary
+• India-US Trade Talks Continue Ahead of G20 Summit
+• Telangana Steps Up Nipah Surveillance After Outbreak</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-10-morning.mp3" length="12919340" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-10-morning.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 08:10:37 -0500</pubDate>
+      <itunes:duration>1614</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Wednesday, 09 December 2026 (Full)</title>
+      <description>Tech giant Anthropic bans AI from code-breaking after models discover encryption vulnerabilities, while the US indicts an executive for smuggling Nvidia AI chips to China.
+
+• Anthropic AI Cryptography Restrictions
+• US Indicts Executive for Nvidia AI Chip Smuggling
+• SEBI and Meta Launch WhatsApp Scam Alert
+• Telangana Nipah Virus Outbreak
+• Germany AfD State Victory
+• India-Canada Trade Talks</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-09-morning.mp3" length="10025132" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-09-morning.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 08:11:05 -0500</pubDate>
+      <itunes:duration>1253</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Tuesday, 08 December 2026 (Full)</title>
+      <description>Tesla and SpaceX terminate mega-merger talks over valuation disputes while India and the US approach an early trade agreement.
+
+• Tesla-SpaceX Merger Cancelled
+• India-US Trade Deal Nears Final Tranche
+• Germany Far-Right AfD Wins State Premier
+• NASA Roman Space Telescope First Images
+• SEBI &amp; Meta Launch WhatsApp Scam Alert</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-08-morning.mp3" length="8426156" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-08-morning.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 08:10:44 -0500</pubDate>
+      <itunes:duration>1053</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Monday, 07 December 2026 (Full)</title>
+      <description>Tesla and SpaceX terminate blockbuster merger talks over valuation disagreements as global markets grapple with AI volatility and central bank policy decisions [S207, S211].
+
+• Tesla and SpaceX Terminate Merger Talks
+• Invest Telangana Global Summit Launches
+• US Federal Reserve Rate Decision Ahead
+• Gadi Eisenkot Forms Israeli Government
+• India-Canada Finalize Trade Pact</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-07-morning.mp3" length="10610732" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-07-morning.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 08:10:39 -0500</pubDate>
+      <itunes:duration>1326</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Weekly Deep Dive — Sunday, 06 December 2026 (Weekly)</title>
+      <description>AI models exposed internet encryption flaws and triggered security migrations, while Indian markets rallied on robust GDP growth, massive FPI inflows, and the Invest Telangana Global Summit.
+
+• AI Models Expose Encryption Flaws
+• Nvidia 10-Q Delay and Congressional Scrutiny
+• India-US Trade Deal Finalization
+• Invest Telangana Global Summit
+• India Q2 GDP Growth Surge</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-06-weekly.mp3" length="5683244" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-06-weekly.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 09:10:40 -0500</pubDate>
+      <itunes:duration>710</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Sunday, 06 December 2026 (Full)</title>
+      <description>OpenAI and Anthropic reveal AI models uncovered internet encryption vulnerabilities, prompting NSA warnings and an industry push toward post-quantum security.
+
+• OpenAI and Anthropic find AI encryption flaws
+• Nvidia delays SEC filing amid CIA scrutiny
+• US employment drops by 6,000 jobs
+• India and US near bilateral trade deal
+• Israeli strike kills Hamas military chief
+• Invest Telangana Global Summit opens tomorrow</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-06-morning.mp3" length="8536748" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-06-morning.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 08:11:12 -0500</pubDate>
+      <itunes:duration>1067</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Saturday, 05 December 2026 (Full)</title>
+      <description>Wall Street tech stocks plunge after Nvidia delays its SEC filing and US jobs unexpectedly contract, while a quantum computing panic triggers a crash in Bitcoin below $43,000.
+
+• Wall Street Tech Sell-off &amp; US Jobs Contraction
+• Nvidia 10-Q Delay &amp; Executive Audit
+• Quantum Security Warning &amp; Crypto Plunge
+• Pakistan Mine Hostage Siege
+• US F-16 Downed Near Hormuz
+• Canada Study Permit Cap
+• Hyderabad Infrastructure &amp; ENT Medical First</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-05-morning.mp3" length="15174764" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-05-morning.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 08:10:38 -0500</pubDate>
+      <itunes:duration>1896</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Friday, 04 December 2026 (Full)</title>
+      <description>The Reserve Bank of India delivered a surprise 50-basis-point rate hike to fight inflation, while US tech stocks fell after reports showed OpenAI missed revenue targets.
+
+• RBI 50 bps jumbo rate hike
+• US Senate subpoenas Nvidia board
+• OpenAI revenue target misses and tech selloff
+• Bitcoin slides on post-quantum encryption alarms
+• Canada Carney drops 2030 climate goals
+• India-US bilateral trade agreement advances</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-04-morning.mp3" length="12874412" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-04-morning.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 08:10:35 -0500</pubDate>
+      <itunes:duration>1609</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Thursday, 03 December 2026 (Full)</title>
+      <description>Anthropic announces plans for an applied frontier AI lab in India, while global tech giants sound an urgent cybersecurity alarm over post-quantum encryption vulnerabilities.
+
+• Anthropic AI Lab in India
+• Tech Giants Issue Post-Quantum Encryption Warning
+• Nvidia CEO Senate Testimony
+• India Parliament Passes Delimitation Bill
+• US Supreme Court AR-15 Arguments</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-03-morning.mp3" length="4483820" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-03-morning.mp3</guid>
+      <pubDate>Thu, 03 Dec 2026 08:10:39 -0500</pubDate>
+      <itunes:duration>560</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
