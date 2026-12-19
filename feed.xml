@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>World Brief</title>
+    <link>https://daily-world-brief.github.io/world-brief-podcast/play.html</link>
+    <description>Daily world news podcast: the world, the USA and India, with Jake and Emma.</description>
+    <language>en-us</language>
+    <itunes:author>World Brief bot</itunes:author>
+    <itunes:image href="https://daily-world-brief.github.io/world-brief-podcast/cover.png"/>
+    <itunes:category text="News"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <item>
+      <title>World Brief — Saturday, 19 December 2026 (Full)</title>
+      <description>Wall Street closed a volatile week with a strong tech rally as global markets digested geopolitical tensions and currency shifts.
+
+• Anthropic Surges Past $2 Trillion Valuation
+• US Approves $7 Billion Arms Package for Israel
+• India Trade Deals Unlock Export Growth
+• US State Department Moves to Deport Somali Refugees
+• Tech Sector AI Safety and Resignations</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-19-morning.mp3" length="13324076" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-19-morning.mp3</guid>
+      <pubDate>Sat, 19 Dec 2026 08:10:39 -0500</pubDate>
+      <itunes:duration>1665</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Friday, 18 December 2026 (Full)</title>
+      <description>The US Congress delivered a historic bipartisan override of President Donald Trump's veto on Jeffrey Epstein records, while the Bank of Japan hiked interest rates to a 31-year high.
+
+• Congress overrides Trump Epstein veto
+• Bank of Japan hikes rates to 31-year high
+• Iran attacks oil tankers near Hormuz
+• Lutnick Senate testimony triggers tech rebound
+• India-US trade terms clarified</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-18-morning.mp3" length="9969260" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-18-morning.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 08:10:38 -0500</pubDate>
+      <itunes:duration>1246</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Thursday, 17 December 2026 (Full)</title>
+      <description>Google agrees to a $1 billion FTC settlement over AI search for children, US President Trump vetoes the Epstein files bill, and India concludes a landmark trade deal with the EU.
+
+• Google FTC $1B AI Settlement
+• Trump Epstein Bill Veto
+• India-EU Trade Pact
+• SEBI IPO GMP Ban
+• Senate Nvidia Hearing &amp; Stolen Chips
+• Middle East Tanker Attacks</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-17-morning.mp3" length="13692716" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-17-morning.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 08:10:37 -0500</pubDate>
+      <itunes:duration>1711</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Wednesday, 16 December 2026 (Full)</title>
+      <description>A historic Russia-Ukraine prisoner exchange begins as US states sue frontier AI labs and Telangana takes full control of the Hyderabad Metro.
+
+• Russia-Ukraine Record Prisoner Swap
+• US States Sue Frontier AI Labs
+• Telangana Buyout of Hyderabad Metro
+• Nvidia Halved and Chip Export Scrutiny
+• US Premium Processing Visa Overhaul
+• FDA Multi-Cancer Screening Approval</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-16-morning.mp3" length="15711404" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-16-morning.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 08:10:44 -0500</pubDate>
+      <itunes:duration>1963</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Tuesday, 15 December 2026 (Full)</title>
+      <description>India and the United States sign a landmark interim trade deal targeting $500 billion in bilateral trade by 2030 while shielding India's dairy and agriculture sectors.
+
+• India-US Interim Trade Deal
+• UK Orders Meta to Allow WhatsApp AI Competition
+• Canada Inflation Cools to 2.4%
+• OpenAI Unveils Skydive Voice Agent
+• West Bengal Coal Mine Trap
+• EU Approves Tesla Hands-Off Driving</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-15-morning.mp3" length="12159596" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-15-morning.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 08:10:36 -0500</pubDate>
+      <itunes:duration>1519</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Monday, 14 December 2026 (Full)</title>
+      <description>India's retail inflation surged to a 25-month high of 6.17% on soaring food prices, while world leaders gather at the G20 summit in Florida amid fresh US-India trade talks and escalating European cyber tensions with Russia.
+
+• India retail inflation jump
+• Trump and Modi G20 trade deal
+• Israel Oct 7 inquiry
+• UK Russia cyber confrontation
+• China Gansu earthquake
+• Carlsberg India IPO</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-14-morning.mp3" length="13702124" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-14-morning.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 08:10:36 -0500</pubDate>
+      <itunes:duration>1712</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Weekly Deep Dive — Sunday, 13 December 2026 (Weekly)</title>
+      <description>A historic free trade breakthrough between India and Canada, a temporary US federal funding reprieve, and an accelerating tech shift toward post-quantum cybersecurity shaped a volatile week where global crude oil prices plunged despite fresh naval tensions in the Persian Gulf.
+
+• India-Canada trade pact concluded
+• US stopgap bill signed preventing shutdown
+• Crude oil plunges under global surplus
+• Post-quantum cryptography push by OpenAI and Anthropic
+• US immigration audits and PERM freeze at Kroger</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-13-weekly.mp3" length="15455468" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-13-weekly.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 09:10:39 -0500</pubDate>
+      <itunes:duration>1931</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Sunday, 13 December 2026 (Full)</title>
+      <description>Canada and India finalize a landmark free trade agreement eliminating over 97% of tariffs, while Washington averts a government shutdown through mid-March.
+
+• Canada-India CEPA Free Trade Pact
+• US Stopgap Funding Averts Shutdown
+• Strait of Hormuz Tanker Mine Detonations
+• India Duty-Free Sugar Import Waiver
+• Post-Quantum AI Encryption Transition</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-13-morning.mp3" length="17900780" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-13-morning.mp3</guid>
+      <pubDate>Sun, 13 Dec 2026 08:10:37 -0500</pubDate>
+      <itunes:duration>2237</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Saturday, 12 December 2026 (Full)</title>
+      <description>The US moved to avert a government shutdown, crude oil plunged on Middle East peace hopes, and Prime Minister Modi kicked off historic trade and mobility talks in Canada.
+
+• US Shutdown Averted
+• Crude Oil Plunge
+• Modi Canada Reset
+• OpenAI Astra &amp; Anthropic Nasdaq 100
+• Serbia Factory Blast</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-12-morning.mp3" length="13123820" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-12-morning.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 08:10:33 -0500</pubDate>
+      <itunes:duration>1640</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Friday, 11 December 2026 (Full)</title>
+      <description>Benjamin Netanyahu has been ousted as Israel's Prime Minister by Gadi Eisenkot, sparking a sharp drop in global oil prices and hope for Middle East de-escalation, even as US markets suffered a sharp selloff over sticky inflation.
+
+• Israel's historic PM handover to Eisenkot
+• Wall Street tech crash and inflation
+• Nvidia leasing pivot and chip smuggling hearings
+• US H-1B wage hikes and Kroger green card suspension
+• Modi visits Canada for landmark trade deal
+• Telangana Nipah containment update</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-11-morning.mp3" length="12092396" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-11-morning.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 08:10:44 -0500</pubDate>
+      <itunes:duration>1511</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>World Brief — Thursday, 10 December 2026 (Full)</title>
+      <description>Global markets slide as the Federal Reserve raises interest rates and signals more tightening to come, while South Korea's parliament impeaches its Supreme Court chief justice.
+
+• Federal Reserve Rate Hike Sparks Global Market Pressures
+• South Korea Impeaches Supreme Court Chief Justice
+• Nvidia Files Delayed 10-Q Report and Adjusts CEO Salary
+• India-US Trade Talks Continue Ahead of G20 Summit
+• Telangana Steps Up Nipah Surveillance After Outbreak</description>
+      <enclosure url="https://daily-world-brief.github.io/world-brief-podcast/audio/2026-12-10-morning.mp3" length="12919340" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-10-morning.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 08:10:37 -0500</pubDate>
+      <itunes:duration>1614</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
